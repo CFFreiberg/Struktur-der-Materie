@@ -334,7 +334,7 @@ e^{-\frac{2r}{a_0}}\cdot r^2\cdot
 \frac{\sin(\Delta k r)}{\Delta k r}
 \right)\mathrm{d}r$$
 
-{{17}}
+                                      {{17}}
 ************************************
 Zunächst vereinfachen wir den Integranden, indem wir die Faktoren zusammenfassen:
 
@@ -343,7 +343,8 @@ $$f_H=\frac{4}{a_0^3\Delta k}
 \cdot\sin(\Delta k r)\,\mathrm{d}r $$
 ************************************
 
-{{18}}
+
+                                      {{18}}
 ************************************
 Für die Lösung dieses Integrals können wir direkt eine Integrationsregel aus dem Bronstein verwenden (Integral vom Typ Nr. 463) oder alternativ auch ein [Onlinetool zum Integrallösen](https://www.wolframalpha.com/calculators/integral-calculator/) :
 
