@@ -182,7 +182,7 @@ $$U_G=-N\frac{\alpha \cdot  q^2}{4\pi\varepsilon_0 \cdot r_0}\bigg(1-\frac{\rho}
 **Lösung Aufgabe 5:**
 
                                       {{2}}
-Bei der metallischen Bindung sind die Valenzelektronen gleichmäßig über den ganzen Festkörper "verschmiert" und sind nicht an einem oder zwei Atomen lokalisiert (im Gegensatz zur kovalenten Bindung). Diese Valenzelktronen bilden einen "See" von ungebundenen, delokalisierten Elektronen, in dem die verbleibenden positiven Ionenrümpfe eingebettet sind. Die Bindungsenergie der metallischen Bindung kommt durch die Reduktion der kinetischen Energie der Valenzelektronen zustande.
+Bei der metallischen Bindung sind die Valenzelektronen über einen größeren Bereich verteilt (delokalisiert) und nicht an einem oder zwei Atomen lokalisiert (im Gegensatz zur kovalenten Bindung). Diese Valenzelktronen bilden einen "See" von ungebundenen, delokalisierten Elektronen, in dem die verbleibenden positiven Ionenrümpfe eingebettet sind. Die Bindungsenergie der metallischen Bindung kommt durch die Reduktion der kinetischen Energie der Valenzelektronen zustande.
 
                                       {{3}}
 > [!Tip]
