@@ -328,45 +328,42 @@ $$\Rightarrow f_H= 4\pi \int_{0}^{\infty} \left (\frac{\frac{1}{\pi a_0^3}\exp\l
 
 
                                       {{16}}
-$$
-f_H= \frac{4}{a_0^3} \int_{0}^{\infty}
+$$f_H= \frac{4}{a_0^3} \int_{0}^{\infty}
 \left(
 e^{-\frac{2r}{a_0}}\cdot r^2\cdot
 \frac{\sin(\Delta k r)}{\Delta k r}
-\right)\mathrm{d}r
-$$
+\right)\mathrm{d}r$$
 
 {{17}}
+************************************
 Zunächst vereinfachen wir den Integranden, indem wir die Faktoren zusammenfassen:
 
-$$
-f_H=\frac{4}{a_0^3\Delta k}
+$$f_H=\frac{4}{a_0^3\Delta k}
 \int_0^\infty r\cdot e^{-\frac{2r}{a_0}}
-\cdot\sin(\Delta k r)\,\mathrm{d}r
-$$
+\cdot\sin(\Delta k r)\,\mathrm{d}r $$
+************************************
 
 {{18}}
+************************************
 Für die Lösung dieses Integrals können wir direkt eine Integrationsregel aus dem Bronstein verwenden (Integral vom Typ Nr. 463) oder alternativ auch ein [Onlinetool zum Integrallösen](https://www.wolframalpha.com/calculators/integral-calculator/) :
 
-$$
-\int x\cdot e^{ax}\cdot\sin(bx)\,\mathrm{d}x
+$$\int x\cdot e^{ax}\cdot\sin(bx)\,\mathrm{d}x
 =
 \frac{x e^{ax}}{a^2+b^2}
 \left[a\sin(bx)-b\cos(bx)\right]
 -
 \frac{e^{ax}}{(a^2+b^2)^2}
-\left[(a^2-b^2)\sin(bx)-2ab\cos(bx)\right]
-$$
+\left[(a^2-b^2)\sin(bx)-2ab\cos(bx)\right]$$
 
 Für unser Integral setzen wir unmittelbar ein (wobei $x$ in der Bronstein-Formel unser $r$ ist):
 
-$$
-a=-\frac{2}{a_0}
+$$a=-\frac{2}{a_0}
 \qquad\text{und}\qquad
-b=\Delta k
-$$
+b=\Delta k$$
+************************************ 
 
 {{19}}
+************************************
 **Einsetzen der Integrationsgrenzen**
 
 Wir betrachten zunächst die obere Integrationsgrenze:
@@ -395,8 +392,10 @@ $$
 -\frac{2ab}{(a^2+b^2)^2}
 }
 $$
+************************************
 
 {{20}}
+************************************
 **Einsetzen der Parameter**
 
 Nun setzen wir $a=-2/a_0$ und $b=\Delta k$ ein:
@@ -416,8 +415,10 @@ $$
 f_H=\frac{16}{\left(4+a_0^2\Delta k^2\right)^2}
 }
 $$
+************************************
 
 {{21}}
+************************************
 **Beachten Sie:**
 
 - Für die Vorwärtsstreuung, d. h. $\Delta k=0$, gilt:
@@ -439,3 +440,4 @@ $$
 Bitte beachten Sie, dass bei der Streuung an einem einzelnen Atom alle Streuvektoren $\Delta k$ erlaubt sind, im Gegensatz zur Streuung an einem Kristall.
 
 **Geschafft!**
+************************************
