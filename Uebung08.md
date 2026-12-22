@@ -285,6 +285,8 @@ $\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen u
 
                                       {{5}}
 $$\mathrm{d}V= \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z= (r \mathrm{d}\theta)\cdot(\mathrm{d}r)\cdot(r \sin \theta \mathrm{d} \varphi)=r^2 \underbrace{\mathrm{d}\theta\sin \theta}_{-\mathrm{d}(\cos \theta)} \cdot \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot =-r^2 \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}(\cos \theta)$$
+>[!Tip]
+>$$\frac{\mathrm{d}}{\mathrm{d}\theta}\cos\theta=-\sin\theta \ \Rightarrow \ \mathrm{d}(\cos\theta)=-\sin\theta \mathrm{d}\theta$$
 
                                       {{6}}
 Damit folgt für eine allgemeine Funktion $f(x,y,z)$
@@ -324,55 +326,116 @@ mit $a_0$ der Bohrscher Radius eingesetzt werden:.
                                       {{15}}
 $$\Rightarrow f_H= 4\pi \int_{0}^{\infty} \left (\frac{\frac{1}{\pi a_0^3}\exp\left ( \frac{-2r}{a_0}\right)}{\Delta kr} \cdot   r^2 \cdot 2 \sin ( \Delta k r ) \right) \mathrm{d}r $$
 
+
                                       {{16}}
-$$\Rightarrow f_H= \frac{4}{a_0^3} \int_{0}^{\infty} \left ( \exp\left ( \frac{-2r}{a_0}\right)\cdot   r^2 \cdot \frac{ \sin ( \Delta k r ) }{\Delta kr} \right) \mathrm{d}r $$
+$$
+f_H= \frac{4}{a_0^3} \int_{0}^{\infty}
+\left(
+e^{-\frac{2r}{a_0}}\cdot r^2\cdot
+\frac{\sin(\Delta k r)}{\Delta k r}
+\right)\mathrm{d}r
+$$
 
-                                      {{17}}
-Dafür muss bei dem Ausdruck für $f_H$ folgende Substitution vorgenommen werden:    
-    $\Delta k \cdot r=x$ und $\Delta k \mathrm{d}r=\mathrm{d}x$
+{{17}}
+Zunächst vereinfachen wir den Integranden, indem wir die Faktoren zusammenfassen:
 
+$$
+f_H=\frac{4}{a_0^3\Delta k}
+\int_0^\infty r\cdot e^{-\frac{2r}{a_0}}
+\cdot\sin(\Delta k r)\,\mathrm{d}r
+$$
 
-                                      {{18}}
-$$\Rightarrow f_H= \frac{4}{a_0^3 } \int_{0}^{\infty} \frac{x^2}{\Delta k^2}e^{  \frac{-2x}{a_0\cdot \Delta k}} \cdot  \frac{ \sin ( x ) }{x} \frac{dx}{\Delta k}=  \frac{4}{a_0^3 \Delta k^3} \int_{0}^{\infty} x e^{  \frac{-2x}{a_0\cdot \Delta k}} \cdot   \sin ( x )  dx$$
+{{18}}
+Für die Lösung dieses Integrals können wir direkt eine Integrationsregel aus dem Bronstein verwenden (Integral vom Typ Nr. 463) oder alternativ auch ein [Onlinetool zum Integrallösen](https://www.wolframalpha.com/calculators/integral-calculator/) :
 
-                                      {{19}}
-An dieser Stelle benötigt der Normalmensch ein [Onlinetool zum Integrallösen](https://www.wolframalpha.com/calculators/integral-calculator/) oder ein altes Tafelwerk ([Bronstein Nr. 463](https://zbmath.org/?q=an:0997.00529)) .
+$$
+\int x\cdot e^{ax}\cdot\sin(bx)\,\mathrm{d}x
+=
+\frac{x e^{ax}}{a^2+b^2}
+\left[a\sin(bx)-b\cos(bx)\right]
+-
+\frac{e^{ax}}{(a^2+b^2)^2}
+\left[(a^2-b^2)\sin(bx)-2ab\cos(bx)\right]
+$$
 
-                                      {{20}}
-Mit größerer Wahrscheinlichkeit kommen Sie zu folgender Erkenntnis, dass sich folgendes Integral nutzen lässt:
-$$\int e^{ax}\cdot x \cdot \sin(bx) dx=\frac{x\cdot e^{ax}}{a^2+b^2}[a \sin(bx)-b \cos(bx)]-\frac{ e^{ax}}{(a^2+b^2)^2}[(a^2-b^2) \sin(bx)-2ab \cos(bx)]$$
-Dabei ist $a=  \frac{-2}{a_0\cdot \Delta k}$ und $b=1$.
+Für unser Integral setzen wir unmittelbar ein (wobei $x$ in der Bronstein-Formel unser $r$ ist):
 
-                                      {{21}}
-************************************
-Einsetzen der Integrationsgrenzen:
+$$
+a=-\frac{2}{a_0}
+\qquad\text{und}\qquad
+b=\Delta k
+$$
 
+{{19}}
+**Einsetzen der Integrationsgrenzen**
 
-+ für $x\rightarrow \infty$ gilt $\frac{x\cdot e^{ax}}{a^2+b^2} \rightarrow 0$, da $a=a=  \frac{-2}{a_0\cdot \Delta k}$ negativ ist.
-+ für $x\rightarrow \infty$ gilt $\frac{ e^{ax}}{a^2+b^2} \rightarrow 0$, da $a=a=  \frac{-2}{a_0\cdot \Delta k}$ negativ ist.
-+ für $x\rightarrow 0$ gilt $\frac{x\cdot e^{ax}}{a^2+b^2} \rightarrow 0$, da $x\rightarrow 0$ im Produkt steht und $e^{ax} \rightarrow1$
-+ für $x\rightarrow 0$ gilt $\frac{ e^{ax}}{a^2+b^2} \rightarrow \frac{1}{(a^2+b^2)^2}$
+Wir betrachten zunächst die obere Integrationsgrenze:
 
+Für $r\rightarrow\infty$ verschwinden beide Terme der Stammfunktion, da $a=-2/a_0$ negativ ist und somit $e^{ar}\rightarrow 0$ gilt.
 
-Damit folgt für diesen Spezialfall der Integrationsgrenzen:
-$$\int_0^{\infty} e^{ax}\cdot x \cdot \sin(bx) dx=\frac{1}{(a^2+b^2)^2}\cdot 2 a b \cos(b\cdot 0)=\frac{2 a b}{(a^2+b^2)^2}$$
+Für die untere Integrationsgrenze $r=0$ gilt:
 
+$$\sin(0)=0,\qquad \cos(0)=1$$
+Ausserdem: für $r\rightarrow 0$ gilt $\frac{r\cdot e^{ar}}{a^2+b^2} \rightarrow 0$, da $r\rightarrow 0$ im Produkt steht und $e^{ar} \rightarrow 1$. 
+Damit verschwindet der erste Term der Stammfunktion vollständig. Für den zweiten Term ergibt sich:
 
-Nun wird  $a=  \frac{-2}{a_0\cdot \Delta k}$ und $b=1$ zurück eingesetzt:
-$$f_H=  \frac{4}{a_0^3 \Delta k^3} \cdot \frac{2\left (-\frac{2}{\Delta k a_0} \cdot 1\right )}{\left (\left(-\frac{2}{\Delta k a_0}\right)^2 + 1^2 \right)^2}=\frac{-16}{a_0^4 \Delta k^4 \left (\left(-\frac{2}{\Delta k a_0}\right)^2 + 1^2 \right)^2}=\frac{-16}{  \left(4 +  \Delta k^2 a_0^2 \right)^2}$$
-************************************
+$$
+-\frac{1}{(a^2+b^2)^2}
+\left[-2ab\right]
+=
+\frac{2ab}{(a^2+b^2)^2}
+$$
 
-                                      {{22}}
-************************************
-Beachten Sie:
+Da das bestimmte Integral aus dem Wert der Stammfunktion an der oberen minus dem Wert an der unteren Integrationsgrenze besteht, erhalten wir:
 
-+ für die Vorwärtsstreuung, d. h.  $\Delta k=0$      ist $ f_{H }=1$. Das entspricht der Ladung des H-Atoms .
-+ für die Rutherford Streuung $\Delta k \cdot  a\gg 1 $   ist $ f_{H } \sim\ \frac{1}{\Delta k^4}$
-************************************
+$$
+\boxed{
+\int_0^\infty r e^{ar}\sin(br)\,\mathrm{d}r
+=
+-\frac{2ab}{(a^2+b^2)^2}
+}
+$$
 
-                                      {{23}}
-Bitte beachten Sie, dass bei der Streuung an einem einzelnen Atom alle Streuvektoren $\Delta k$ erlaubt sind, im Gegensatz zur Streuung am Kristall. 
+{{20}}
+**Einsetzen der Parameter**
 
-                                      {{24}}
-Geschafft!
+Nun setzen wir $a=-2/a_0$ und $b=\Delta k$ ein:
 
+$$
+f_H=
+\frac{4}{a_0^3\Delta k}
+\cdot
+\frac{-2\left(-\frac{2}{a_0}\right)\Delta k}
+{\left[\left(-\frac{2}{a_0}\right)^2+(\Delta k)^2\right]^2}
+$$
+
+Nach dem Kürzen und Zusammenfassen erhalten wir:
+
+$$
+\boxed{
+f_H=\frac{16}{\left(4+a_0^2\Delta k^2\right)^2}
+}
+$$
+
+{{21}}
+**Beachten Sie:**
+
+- Für die Vorwärtsstreuung, d. h. $\Delta k=0$, gilt:
+
+$$
+f_H(0)=1
+$$
+
+Das entspricht der gesamten Elektronenladung bzw. der normierten Elektronendichte des Wasserstoffatoms.
+
+- Für große Streuvektoren, d. h. $\Delta k\cdot a_0\gg 1$, ergibt sich:
+
+$$
+f_H\sim\frac{16}{a_0^4\Delta k^4}
+\sim\frac{1}{\Delta k^4}
+$$
+
+{{22}}
+Bitte beachten Sie, dass bei der Streuung an einem einzelnen Atom alle Streuvektoren $\Delta k$ erlaubt sind, im Gegensatz zur Streuung an einem Kristall.
+
+**Geschafft!**
