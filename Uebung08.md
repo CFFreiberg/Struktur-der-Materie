@@ -411,23 +411,13 @@ f_H=\frac{16}{\left(4+a_0^2\Delta k^2\right)^2}
 $$
 ************************************
                                        {{21}}
-************************************
 **Beachten Sie:**
-
-- Für die Vorwärtsstreuung, d. h. $\Delta k=0$, gilt:
-
-$$
-f_H(0)=1
-$$
-
+Für die Vorwärtsstreuung, d. h. $\Delta k=0$, gilt:
+$$f_H(0)=1$$
 Das entspricht der gesamten Elektronenladung bzw. der normierten Elektronendichte des Wasserstoffatoms.
-
-- Für große Streuvektoren, d. h. $\Delta k\cdot a_0\gg 1$, ergibt sich:
-
-$$
-f_H\sim\frac{16}{a_0^4\Delta k^4}
-\sim\frac{1}{\Delta k^4}
-$$
+Für große Streuvektoren, d. h. $\Delta k\cdot a_0\gg 1$, ergibt sich:
+$$f_H\sim\frac{16}{a_0^4\Delta k^4}
+\sim\frac{1}{\Delta k^4}$$
 
 {{22}}
 Bitte beachten Sie, dass bei der Streuung an einem einzelnen Atom alle Streuvektoren $\Delta k$ erlaubt sind, im Gegensatz zur Streuung an einem Kristall.
