@@ -285,6 +285,7 @@ $\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen u
 
                                       {{5}}
 $$\mathrm{d}V= \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z= (r \mathrm{d}\theta)\cdot(\mathrm{d}r)\cdot(r \sin \theta \mathrm{d} \varphi)=r^2 \underbrace{\mathrm{d}\theta\sin \theta}_{-\mathrm{d}(\cos \theta)} \cdot \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot =-r^2 \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}(\cos \theta)$$
+                                      {{5}}
 >[!Tip]
 >$$\frac{\mathrm{d}}{\mathrm{d}\theta}\cos\theta=-\sin\theta \ \Rightarrow \ \mathrm{d}(\cos\theta)=-\sin\theta \mathrm{d}\theta$$
 
