@@ -284,7 +284,7 @@ $\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen u
 
 
                                       {{5}}
-$$\mathrm{d}V= \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z= (r \mathrm{d}\theta)\cdot(\mathrm{d}r)\cdot(r \sin \theta \mathrm{d} \varphi)=r^2\sin \theta \cdot \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}\theta=-r^2 \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}(\cos \theta)$$
+$$\mathrm{d}V= \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z= (r \mathrm{d}\theta)\cdot(\mathrm{d}r)\cdot(r \sin \theta \mathrm{d} \varphi)=r^2 \underbrace{\mathrm{d}\theta\sin \theta}_{-\mathrm{d}(\cos \theta)} \cdot \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot =-r^2 \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}(\cos \theta)$$
 
                                       {{6}}
 Damit folgt für eine allgemeine Funktion $f(x,y,z)$
@@ -296,25 +296,25 @@ $$f_H=\int_V \mathrm{d}V \cdot n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r}) = 
 
 
                                       {{8}}
-$$\Rightarrow f_H= \int_{0}^{\infty}\int_{0}^{2\pi}\int_{\cos \theta = 1}^{\cos \theta =-1}  -r^2 (d (\cos\theta)) \ d\varphi\ dr \cdot {n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r})}$$
+$$\Rightarrow f_H=\int_V \mathrm{d}V \cdot n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r}) = \int_{0}^{\infty}\int_{0}^{2\pi}\int_{0}^{\pi}  r^2 \underbrace{\sin{\theta} \mathrm{d}\theta}_{\mathrm{d}(\cos \theta)}\ \mathrm{d}\varphi\cdot \mathrm{d}r \cdot {n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r})}$$
 
                                       {{9}}
-$$\Rightarrow f_H= 2\pi \int_{0}^{\infty}\int_{\cos \theta = 1}^{\cos \theta =-1}  -r^2 (d (\cos\theta)) \  dr \cdot {n_H(r) \exp (-i \Delta k r \cos \theta)}$$
+$$\Rightarrow f_H= 2\pi \int_{0}^{\infty}\int_{\cos \theta = 1}^{\cos \theta =-1}  -r^2 (\mathrm{d} (\cos\theta)) \  \mathrm{d}r \cdot {n_H(r) \exp (-i \Delta k r \cos \theta)}$$
 
                                       {{10}}
 wobei $\theta$ der Winkel zwischen $\vec{r}$ und $\Delta \vec{k} $ ist. Das Integral nach $d \cos \theta$ kann einfach durchgeführt werden. Beim Vertauschen der Integrationsgrenzen fällt auch das vordere  $-$ weg.
 
                                       {{11}}
-$$\Rightarrow f_H= 2\pi \int_{0}^{\infty} \left [n_H(r) \cdot   r^2 \cdot \frac{{ \exp (-i \Delta k r \cos \theta)}}{-i \Delta kr} \right]_{-1}^{1} dr $$
+$$\Rightarrow f_H= 2\pi \int_{0}^{\infty} \left [n_H(r) \cdot   r^2 \cdot \frac{{ \exp (-i \Delta k r \cos \theta)}}{-i \Delta kr} \right]_{-1}^{1} \mathrm{d}r $$
 
 
                                       {{12}}
-$$\Rightarrow f_H= 2\pi \int_{0}^{\infty} \left (n_H(r) \cdot   r^2 \cdot \frac{{ \exp (-i \Delta k r 1)-\exp (-i \Delta k r (-1))}}{-i \Delta k r} \right) dr $$
+$$\Rightarrow f_H= 2\pi \int_{0}^{\infty} \left (n_H(r) \cdot   r^2 \cdot \frac{{ \exp (-i \Delta k r 1)-\exp (-i \Delta k r (-1))}}{-i \Delta k r} \right) \mathrm{d}r $$
  folgt:
 
 
                                       {{13}}
-$$\Rightarrow f_H= 2\pi \int_{0}^{\infty} \left (\frac{n_H(r)}{\Delta kr} \cdot   r^2 \cdot 2 \sin ( \Delta k r ) \right) dr $$
+$$\Rightarrow f_H= 2\pi \int_{0}^{\infty} \left (\frac{n_H(r)}{\Delta kr} \cdot   r^2 \cdot 2 \sin ( \Delta k r ) \right) \mathrm{d}r $$
 
 
                                       {{14}}
@@ -322,14 +322,14 @@ An dieser Stelle kann nun die Elektronendichteverteilung für H-Atom $n(r)=\frac
 mit $a_0$ der Bohrscher Radius eingesetzt werden:.
 
                                       {{15}}
-$$\Rightarrow f_H= 4\pi \int_{0}^{\infty} \left (\frac{\frac{1}{\pi a_0^3}\exp\left ( \frac{-2r}{a_0}\right)}{\Delta kr} \cdot   r^2 \cdot 2 \sin ( \Delta k r ) \right) dr $$
+$$\Rightarrow f_H= 4\pi \int_{0}^{\infty} \left (\frac{\frac{1}{\pi a_0^3}\exp\left ( \frac{-2r}{a_0}\right)}{\Delta kr} \cdot   r^2 \cdot 2 \sin ( \Delta k r ) \right) \mathrm{d}r $$
 
                                       {{16}}
-$$\Rightarrow f_H= \frac{4}{a_0^3} \int_{0}^{\infty} \left ( \exp\left ( \frac{-2r}{a_0}\right)\cdot   r^2 \cdot \frac{ \sin ( \Delta k r ) }{\Delta kr} \right) dr $$
+$$\Rightarrow f_H= \frac{4}{a_0^3} \int_{0}^{\infty} \left ( \exp\left ( \frac{-2r}{a_0}\right)\cdot   r^2 \cdot \frac{ \sin ( \Delta k r ) }{\Delta kr} \right) \mathrm{d}r $$
 
                                       {{17}}
 Dafür muss bei dem Ausdruck für $f_H$ folgende Substitution vorgenommen werden:    
-    $\Delta k \cdot r=x$ und $\Delta k dr=dx$
+    $\Delta k \cdot r=x$ und $\Delta k \mathrm{d}r=\mathrm{d}x$
 
 
                                       {{18}}
