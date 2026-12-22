@@ -335,18 +335,15 @@ e^{-\frac{2r}{a_0}}\cdot r^2\cdot
 \right)\mathrm{d}r$$
 
                                       {{17}}
-************************************
-Zunächst vereinfachen wir den Integranden, indem wir die Faktoren zusammenfassen:
 
+Zunächst vereinfachen wir den Integranden, indem wir die Faktoren zusammenfassen:
 $$f_H=\frac{4}{a_0^3\Delta k}
 \int_0^\infty r\cdot e^{-\frac{2r}{a_0}}
 \cdot\sin(\Delta k r)\,\mathrm{d}r $$
-************************************
+
 
                                        {{18}}
-************************************
 Für die Lösung dieses Integrals können wir direkt eine Integrationsregel aus dem Bronstein verwenden (Integral vom Typ Nr. 463) oder alternativ auch ein [Onlinetool zum Integrallösen](https://www.wolframalpha.com/calculators/integral-calculator/) :
-
 $$\int x\cdot e^{ax}\cdot\sin(bx)\,\mathrm{d}x
 =
 \frac{x e^{ax}}{a^2+b^2}
@@ -354,19 +351,12 @@ $$\int x\cdot e^{ax}\cdot\sin(bx)\,\mathrm{d}x
 -
 \frac{e^{ax}}{(a^2+b^2)^2}
 \left[(a^2-b^2)\sin(bx)-2ab\cos(bx)\right]$$
-
 Für unser Integral setzen wir unmittelbar ein (wobei $x$ in der Bronstein-Formel unser $r$ ist):
-
 $$a=-\frac{2}{a_0}
 \qquad\text{und}\qquad
 b=\Delta k$$
-************************************ 
 
-<<<<<<< HEAD
                                        {{19}}
-=======
-                                      {{19}}
->>>>>>> 657a0e05f364b83b20ad257cb8ed117b5daaf996
 ************************************
 **Einsetzen der Integrationsgrenzen**
 
@@ -398,11 +388,7 @@ $$
 $$
 ************************************
 
-<<<<<<< HEAD
                                        {{20}}
-=======
-                                      {{20}}
->>>>>>> 657a0e05f364b83b20ad257cb8ed117b5daaf996
 ************************************
 **Einsetzen der Parameter**
 
@@ -447,4 +433,3 @@ $$
 Bitte beachten Sie, dass bei der Streuung an einem einzelnen Atom alle Streuvektoren $\Delta k$ erlaubt sind, im Gegensatz zur Streuung an einem Kristall.
 
 **Geschafft!**
-************************************
