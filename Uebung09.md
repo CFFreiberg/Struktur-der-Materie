@@ -291,7 +291,7 @@ $$\begin{align*}
 
                                       {{6}}
 > [!IMPORTANT]
-> Plus (+) oder Minus (-) je nach Definition der Wechselwwirkungsenergie
+> Plus (+) oder Minus (-) je nach Definition der Wechselwirkungsenergie
 
 
 ## Aufgabe 9
