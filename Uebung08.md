@@ -343,8 +343,7 @@ $$f_H=\frac{4}{a_0^3\Delta k}
 \cdot\sin(\Delta k r)\,\mathrm{d}r $$
 ************************************
 
-
-                                      {{18}}
+                                       {{18}}
 ************************************
 Für die Lösung dieses Integrals können wir direkt eine Integrationsregel aus dem Bronstein verwenden (Integral vom Typ Nr. 463) oder alternativ auch ein [Onlinetool zum Integrallösen](https://www.wolframalpha.com/calculators/integral-calculator/) :
 
@@ -363,7 +362,11 @@ $$a=-\frac{2}{a_0}
 b=\Delta k$$
 ************************************ 
 
+<<<<<<< HEAD
+                                       {{19}}
+=======
                                       {{19}}
+>>>>>>> 657a0e05f364b83b20ad257cb8ed117b5daaf996
 ************************************
 **Einsetzen der Integrationsgrenzen**
 
@@ -395,7 +398,11 @@ $$
 $$
 ************************************
 
+<<<<<<< HEAD
+                                       {{20}}
+=======
                                       {{20}}
+>>>>>>> 657a0e05f364b83b20ad257cb8ed117b5daaf996
 ************************************
 **Einsetzen der Parameter**
 
@@ -417,8 +424,7 @@ f_H=\frac{16}{\left(4+a_0^2\Delta k^2\right)^2}
 }
 $$
 ************************************
-
-                                      {{21}}
+                                       {{21}}
 ************************************
 **Beachten Sie:**
 
