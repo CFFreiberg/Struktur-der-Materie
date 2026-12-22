@@ -267,7 +267,7 @@ Wasserstoffbrückenbindungen sind jedoch keineswegs auf Wasser beschränkt, sond
                                       {{2}}
 Die Madelung Konstante $\alpha$ ist definiert als 
 $$\alpha\ =\ \sum_{j}\frac{\pm}{p_{ij}}$$
-wobei $R\cdot p_{ij}$ der Abstand  der Atome zueinander ist. Für Ionen mit gleichem Vorzeichen wird per Definition ein "+" verwendet, für Ionenpaare mit unterschiedlichem Vorzeichen der Ladung ein "-".
+wobei $R\cdot p_{ij}$ der Abstand  der Atome zueinander ist. Die Vorzeichenverwendung für die Beiträge der gleichnamigen und ungleichnamigen Ionenpaare muss konsistent sein mit der Definition der Gitterenergie (siehe Aufgabe 4). Für Ionenpaare mit gleichem Vorzeichen also ein "-" verwendet, für Ionenpaare mit unterschiedlichem Vorzeichen der Ladung ein "+". Dass führt dazu, dass die Madelung-Komnstante üblicherweise positiv ist, und die Madelung Energie (gesamte Coulomb-Wechselwirkungen) negativ (also anziehende WW). 
 
                                       {{3}}
 Für das ebene Gitter gilt: $\alpha_{3\ }=$
