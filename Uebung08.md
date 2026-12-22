@@ -284,11 +284,12 @@ $\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen u
 
 
                                       {{5}}
+********************************************************
 $$\mathrm{d}V= \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z= (r \mathrm{d}\theta)\cdot(\mathrm{d}r)\cdot(r \sin \theta \mathrm{d} \varphi)=r^2 \underbrace{\mathrm{d}\theta\sin \theta}_{-\mathrm{d}(\cos \theta)} \cdot \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot =-r^2 \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}(\cos \theta)$$
-                                      {{5}}
+                                      
 >[!Tip]
 >$$\frac{\mathrm{d}}{\mathrm{d}\theta}\cos\theta=-\sin\theta \ \Rightarrow \ \mathrm{d}(\cos\theta)=-\sin\theta \mathrm{d}\theta$$
-
+*********************************************************
                                       {{6}}
 Damit folgt für eine allgemeine Funktion $f(x,y,z)$
 $$\Rightarrow \int \mathrm{d}V f(x,y,z)=\int_V f(x,y,z) \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z =\int_{r=0}^{\infty}\int_{\varphi=0}^{2\pi}\int_{\theta=0}^{\pi}{f(r,\varphi, \theta)\cdot r^2\sin{\theta\ \mathrm{d}\theta\ \mathrm{d}\varphi\ \mathrm{d}r}}$$
@@ -422,5 +423,4 @@ $$f_H\sim\frac{16}{a_0^4\Delta k^4}
 
 {{22}}
 Bitte beachten Sie, dass bei der Streuung an einem einzelnen Atom alle Streuvektoren $\Delta k$ erlaubt sind, im Gegensatz zur Streuung an einem Kristall.
-
 **Geschafft!**
