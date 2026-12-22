@@ -276,7 +276,7 @@ $$y =r \cdot \sin \varphi \sin \theta$$
 $$z = r \cdot  \cos \theta$$
 
                                       {{3}}
-$\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen und $r$ der Abstand zum Ursprung. Es gilt für das Volumenelemt $dV$:
+$\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen und $r$ der Abstand zum Ursprung. Es gilt für das Volumenelemt $\mathrm{d}V$:
 
                                       {{4}}
 ![Volumenelement in Kugekoordinaten](media/VolumenelemntKugelkoordinaten.png "*[Volumenelement in Kugelkoordinaten, Quelle HTW Berlin](https://mediathek.htw-berlin.de/getMedium/50f14be8a5d003c8a5d2daa9f5f6fc79.pdf)*")
@@ -284,15 +284,15 @@ $\varphi$ ist der Azimutwinkel, $\theta$ der Höhenwinkel vom Pol aus gemessen u
 
 
                                       {{5}}
-$$dV= dx \cdot dy \cdot dz= (r d\theta)\cdot(dr)\cdot(r \sin \theta d \varphi)=r^2\sin \theta \cdot dr \cdot  d\varphi \cdot d\theta=-r^2 dr \cdot  d\varphi \cdot d(\cos \theta)$$
+$$\mathrm{d}V= \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z= (r \mathrm{d}\theta)\cdot(\mathrm{d}r)\cdot(r \sin \theta \mathrm{d} \varphi)=r^2\sin \theta \cdot \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}\theta=-r^2 \mathrm{d}r \cdot  \mathrm{d}\varphi \cdot \mathrm{d}(\cos \theta)$$
 
                                       {{6}}
 Damit folgt für eine allgemeine Funktion $f(x,y,z)$
-$$\Rightarrow \int dV f(x,y,z)=\int_V f(x,y,z) dx \cdot dy \cdot dz =\int_{r=0}^{\infty}\int_{\varphi=0}^{2\pi}\int_{\theta=0}^{\pi}{f(r,\varphi, \theta)\cdot r^2\sin{\theta\ d\theta\ d\varphi\ dr}}$$
+$$\Rightarrow \int \mathrm{d}V f(x,y,z)=\int_V f(x,y,z) \mathrm{d}x \cdot \mathrm{d}y \cdot \mathrm{d}z =\int_{r=0}^{\infty}\int_{\varphi=0}^{2\pi}\int_{\theta=0}^{\pi}{f(r,\varphi, \theta)\cdot r^2\sin{\theta\ \mathrm{d}\theta\ \mathrm{d}\varphi\ \mathrm{d}r}}$$
 Für den Atomformfaktor vom H-Atom gilt damit:
 
                                       {{7}}
-$$f_H=\int_V dV \cdot n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r}) = \int_{0}^{\infty}\int_{0}^{2\pi}\int_{0}^{\pi}  r^2\sin{\theta\ d\theta\ d\varphi\ dr} \cdot {n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r})}$$
+$$f_H=\int_V \mathrm{d}V \cdot n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r}) = \int_{0}^{\infty}\int_{0}^{2\pi}\int_{0}^{\pi}  r^2\sin{\theta\ \mathrm{d}\theta\ \mathrm{d}\varphi\ \mathrm{d}r} \cdot {n_H(r) \exp (-i \Delta \vec{ k} \cdot \vec{r})}$$
 
 
                                       {{8}}
